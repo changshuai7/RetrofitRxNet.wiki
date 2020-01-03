@@ -1,6 +1,7 @@
 ## 常见问题
-1. 使用OkHttp3在Android P 出现的错误：CLEARTEXT communication to host not permitted by network：
-使用OkHttp3做网络请求框架时，如果是http请求而非https请求，会导致请求失败，因为Android P之后系统限制了明文的网络请求，非加密请求会被系统禁止掉。详情请查阅：https://www.jianshu.com/p/fa6664cda808
+问题1：使用OkHttp3在Android P 出现的错误：CLEARTEXT communication to host not permitted by network：
+
+回答：使用OkHttp3做网络请求框架时，如果是http请求而非https请求，会导致请求失败，因为Android P之后系统限制了明文的网络请求，非加密请求会被系统禁止掉。详情请查阅：https://www.jianshu.com/p/fa6664cda808
 
 ## 未来计划
 1. 上传下载功能
