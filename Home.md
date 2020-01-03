@@ -5,7 +5,7 @@
 
 ## 未来计划
 1. 上传下载功能
-2. 参考项目：[RxHttpUtils项目](https://github.com/lygttpod/RxHttpUtils) 做优# 化。
+2. 参考项目：[RxHttpUtils项目](https://github.com/lygttpod/RxHttpUtils) 做优化。
 
 ## 思考
 1. 是否使用公共参数/请求头可通过请求头动态配置
